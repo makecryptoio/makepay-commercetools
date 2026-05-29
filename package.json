@@ -1,0 +1,24 @@
+{
+  "name": "@makepay/commercetools",
+  "version": "0.1.0",
+  "description": "commercetools Payment API Extension service for MakePay hosted checkout.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "validate": "node scripts/validate.mjs"
+  },
+  "keywords": [
+    "makepay",
+    "commercetools",
+    "payments",
+    "api-extension",
+    "webhooks"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}
+
